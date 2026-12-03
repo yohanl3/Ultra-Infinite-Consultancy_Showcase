@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="850" viewBox="0 0 1480 850" role="img" aria-labelledby="title desc">
+  <title id="title">Ultra Infinite Consultancy high-level architecture</title>
+  <desc id="desc">React and JavaScript frontend sends HTTP JSON requests to Spring Boot REST API controllers. Services connect through Spring Data JPA repositories to MySQL. The enquiry workflow invokes Spring Mail for SMTP email notifications. Source-based component view; no live deployment or delivery claim.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#576781" stroke-width="1.7" stroke-linejoin="round"/></marker></defs>
+  <rect width="1480" height="850" rx="26" fill="#f7f9fc"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="65" y="52" width="7" height="72" rx="3" fill="#078b86"/>
+    <text x="94" y="85" font-size="33" font-weight="700" fill="#172b46">Ultra Infinite Consultancy</text>
+    <text x="94" y="120" font-size="20" fill="#5a6b81">High-level website and backend architecture</text>
+    <text x="65" y="191" font-size="14" letter-spacing="2" font-weight="700" fill="#6c7b90">PRESENTATION</text>
+    <text x="540" y="191" font-size="14" letter-spacing="2" font-weight="700" fill="#6c7b90">APPLICATION</text>
+    <text x="1115" y="191" font-size="14" letter-spacing="2" font-weight="700" fill="#6c7b90">PERSISTENCE</text>
+    <rect x="65" y="225" width="330" height="325" rx="19" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+    <rect x="65" y="225" width="330" height="7" rx="3" fill="#2375cc"/>
+    <text x="95" y="280" font-size="26" font-weight="700" fill="#1f4f80">React + JavaScript</text>
+    <text x="95" y="327" font-size="18" fill="#54657d">React Router and shared UI</text>
+    <text x="95" y="363" font-size="18" fill="#54657d">Company information</text>
+    <text x="95" y="399" font-size="18" fill="#54657d">Service catalogue interface</text>
+    <text x="95" y="435" font-size="18" fill="#54657d">Contact form and feedback</text>
+    <text x="95" y="486" font-size="17" fill="#6d7d91">Responsive CSS layouts</text>
+    <rect x="540" y="225" width="430" height="325" rx="19" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+    <rect x="540" y="225" width="430" height="7" rx="3" fill="#078b86"/>
+    <text x="570" y="280" font-size="26" font-weight="700" fill="#145f62">Java + Spring Boot REST API</text>
+    <rect x="570" y="311" width="370" height="51" rx="9" fill="#ecf7f7"/>
+    <text x="755" y="343" text-anchor="middle" font-size="19" fill="#295c64">Controllers + validated DTOs</text>
+    <rect x="570" y="380" width="370" height="51" rx="9" fill="#ecf7f7"/>
+    <text x="755" y="412" text-anchor="middle" font-size="19" fill="#295c64">Services + enquiry workflow</text>
+    <rect x="570" y="449" width="370" height="51" rx="9" fill="#ecf7f7"/>
+    <text x="755" y="481" text-anchor="middle" font-size="19" fill="#295c64">Spring Data JPA repositories</text>
+    <rect x="1115" y="225" width="300" height="325" rx="19" fill="#ffffff" stroke="#d6dfeb" stroke-width="2"/>
+    <rect x="1115" y="225" width="300" height="7" rx="3" fill="#2375cc"/>
+    <text x="1145" y="280" font-size="26" font-weight="700" fill="#1f4f80">MySQL</text>
+    <text x="1145" y="345" font-size="18" fill="#54657d">Service catalogue records</text>
+    <text x="1145" y="383" font-size="18" fill="#54657d">Enquiry persistence</text>
+    <text x="1145" y="474" font-size="17" fill="#6d7d91">JPA / Connector/J</text>
+    <g fill="none" stroke="#576781" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M406 385 H527"/>
+      <path d="M981 385 H1102"/>
+      <path d="M755 562 V632"/>
+    </g>
+    <text x="466" y="355" text-anchor="middle" font-size="16" fill="#54657d">HTTP / JSON</text>
+    <text x="1042" y="355" text-anchor="middle" font-size="16" fill="#54657d">Persistence</text>
+    <rect x="540" y="645" width="430" height="103" rx="17" fill="#eaf4fc" stroke="#d0e2f2" stroke-width="2"/>
+    <text x="755" y="687" text-anchor="middle" font-size="23" font-weight="700" fill="#1f4f80">Spring Mail / SMTP</text>
+    <text x="755" y="720" text-anchor="middle" font-size="18" fill="#54657d">Enquiry email notification integration</text>
+    <text x="790" y="607" font-size="16" fill="#54657d">Notification call</text>
+    <text x="65" y="670" font-size="16" font-weight="700" fill="#52647c">COMPONENT VIEW</text>
+    <text x="65" y="703" font-size="17" fill="#6d7d91">Based on reviewed source</text>
+    <text x="65" y="732" font-size="17" fill="#6d7d91">Live backend not revalidated</text>
+    <path d="M65 793 H1415" stroke="#d6dfeb"/>
+    <text x="65" y="825" font-size="15" fill="#6d7d91">Internship portfolio overview</text>
+    <text x="1415" y="825" text-anchor="end" font-size="15" fill="#6d7d91">No endpoints, credentials or database structures shown</text>
+  </g>
+</svg>
